@@ -1,4 +1,4 @@
-# 📊 Monitoring Stack — Prometheus + Grafana + Alertmanager
+# Monitoring Stack — Prometheus + Grafana + Alertmanager
 
 Production-ready monitoring stack that runs with a single command. Collects host metrics, visualizes them in Grafana, and fires alerts when thresholds are breached.
 
